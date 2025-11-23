@@ -29,4 +29,4 @@ The `branding/tokens.json` file maps these configuration values to design tokens
 
 ## Multi-Instance Deployment
 
-For multi-tenant setups, each school instance will have its own `instance.json` injected or mounted into the container/environment. The codebase remains the same, but the behavior and look are driven by this configuration.
+For multi-tenant setups, each school instance will have its own `instance.json` injected or mounted into the container/environment. The codebase remains the same, but the behavior and look are driven by this configuration. test
