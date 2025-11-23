@@ -1,0 +1,35 @@
+{
+  "school_id": "uuid-placeholder", // Unique identifier for the school instance
+  "school_name": "Your School Name", // Display name of the school
+  "domain": "school-domain.com", // Custom domain for the school
+  "branding": {
+    "primary_color": "#0EA5E9", // Main brand color (buttons, headers)
+    "secondary_color": "#4ADE80", // Secondary accent color
+    "accent_color": "#FACC15", // Highlight/warning color
+    "background_color": "#FFFFFF", // App background color
+    "text_color": "#1F2937", // Primary text color
+    "logo_url": "/public/branding/logo.png", // Path to logo image
+    "favicon_url": "/public/branding/favicon.ico" // Path to favicon
+  },
+  "modules": {
+    "attendance": true, // Enable attendance tracking
+    "homework": true, // Enable homework/assignments
+    "exams": true, // Enable exams and results
+    "fees": true, // Enable fee management
+    "transport": false, // Enable transport module
+    "hostel": false, // Enable hostel module
+    "support_staff": true // Enable support staff management
+  },
+  "feature_toggles": {
+    "parent_chat": false, // Enable parent-teacher chat
+    "google_login": true, // Enable Google OAuth
+    "otp_login": true, // Enable OTP-based login
+    "pdf_reports": true, // Enable PDF report generation
+    "multi_language": false // Enable multi-language support
+  },
+  "contact": {
+    "phone": "+91-000-000-0000", // School contact phone
+    "email": "info@school.com", // School contact email
+    "address": "Address Line" // School physical address
+  }
+}
