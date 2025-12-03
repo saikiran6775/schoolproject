@@ -1,32 +1,11 @@
-import { supabase } from '../supabase-api/client';
-
 export const authService = {
-  async login(email: string) {
-    const { error } = await supabase.auth.signInWithOtp({ email });
-    return { error };
+  login: async (email: string, password: string) => {
+    // Placeholder for login logic
+    console.log('Logging in', email)
+    return { user: { email }, token: 'placeholder-token' }
   },
-
-  async logout() {
-    const { error } = await supabase.auth.signOut();
-    return { error };
-  },
-
-  async getSession() {
-    const { data, error } = await supabase.auth.getSession();
-    return { session: data.session, error };
-  },
-
-  async getUser() {
-    const { data: { user }, error } = await supabase.auth.getUser();
-    return { user, error };
-  },
-  
-  async getProfile(userId: string) {
-    const { data, error } = await supabase
-      .from('profiles')
-      .select('*')
-      .eq('id', userId)
-      .single();
-    return { data, error };
+  logout: async () => {
+    // Placeholder for logout logic
+    console.log('Logging out')
   }
-};
+}
